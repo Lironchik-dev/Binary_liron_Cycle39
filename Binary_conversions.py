@@ -4,7 +4,6 @@ def dec_to_bin(num, size):
     binary_str = bin(num)[2:]
     return binary_str.zfill(size)
 
-print(dec_to_bin(0, 8))
 
 def convert_to_2_complement(bin_num):
     result = ''
@@ -25,5 +24,11 @@ def convert_to_2_complement(bin_num):
             result[i] = '0'
     return ''.join(result)
 
-print(convert_to_2_complement('00000111'))
-    
+
+def main():
+    binary_number = dec_to_bin(42, 8)
+    converted_num = convert_to_2_complement(binary_number)
+    print(converted_num)
+
+if __name__ == "__main__":
+    main()
